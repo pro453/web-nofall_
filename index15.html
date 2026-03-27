@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Ôn thi Toán lớp 10(tự chế) </title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        .header {
+            background: linear-gradient(90deg, #4a5bdc, #a64bdc);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .header h1 {
+            font-size: 40px;
+        }
+
+        .header p {
+            font-size: 18px;
+        }
+
+        .container {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .card {
+            width: 300px;
+            background: white;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .card h2 {
+            color: #333;
+        }
+
+        .info {
+            color: gray;
+            margin: 10px 0;
+        }
+
+        .btn {
+            background: linear-gradient(90deg, #4a5bdc, #a64bdc);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Ôn Tuyển sinh Toán lớp 10( tự chế) </h1>
+        <p>Luyện đề trắc nghiệm - Chấm điểm tự động (đừng google nhé) </p>
+    </div>
+
+    <div class="container">
+        <h2>Chọn đề thi</h2>
+
+        <div class="card">
+            <h2>Đề Toán</h2>
+            <p class="info">⏱ 90 phút</p>
+            <p class="info">📚 10 câu trắc nghiệm</p>
+
+            <button class="btn" onclick="startExam()">
+                Bắt đầu làm bài
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function startExam(){
+            alert("Bắt đầu làm bài thi!");
+            window.location.href = "exam.html";
+        }
+    </script>
+
+</body>
+</html>
